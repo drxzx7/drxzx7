@@ -37,7 +37,7 @@
 ## 🔗 Connect & Profiles
 
 <p align="center">
-  <a href="https://drxzx7.github.io" target="_blank" title="Portfolio">
+  <a href="https://my-portfolio-code-art2.vercel.app/" target="_blank" title="Portfolio">
     <img src="https://cdn.simpleicons.org/aboutdotme/2DD4BF" alt="Portfolio" height="40" />
   </a>
   &nbsp;&nbsp;
