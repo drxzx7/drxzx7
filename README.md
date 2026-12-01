@@ -98,9 +98,9 @@
       <td>✅ Completed</td>
     </tr>
     <tr>
-      <td>📊 <b>LeetCode Tracker CLI</b></td>
+      <td>📊 <b> JARVIS Voice Assistant </b></td>
       <td>Python · FastAPI · MongoDB</td>
-      <td>🧪 Planning</td>
+      <td>✅ Completed</td>
     </tr>
     <tr>
       <td>🧠 <b>Algorithm Visualizer</b></td>
