@@ -110,7 +110,7 @@
     <tr>
       <td>☁️ <b>Cloud Config Server</b></td>
       <td>Spring Cloud · AWS · Git</td>
-      <td>🔄 In Progress</td>
+      <td>✅ Completed</td>
     </tr>
   </tbody>
 </table>
