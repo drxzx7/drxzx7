@@ -66,13 +66,6 @@
   </a>
 </p>
 
-<!-- Line 1b: Resilience & Microservices -->
-<p align="center">
-  <img src="resilience4j.svg" width="48" height="48" alt="Resilience4j" />
-  <img src="circuit-breaker.svg" width="48" height="48" alt="Circuit Breaker" />
-  <img src="openfeign.svg" width="48" height="48" alt="OpenFeign Client" />
-</p>
-
 <!-- Line 2: Frontend → Version Control → Utilities → IDEs -->
 <p align="center">
   <a href="https://skillicons.dev">
