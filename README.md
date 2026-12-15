@@ -59,10 +59,10 @@
 ## 🛠️ Languages & Tools
 
 
-<!-- Line 1: Languages → Framework → Databases → DevOps -->
+<!-- Line 1: Languages → Framework → Databases → DevOps → Monitoring -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,c,cpp,html,spring,mysql,mongodb,docker,kubernetes,aws,rabbitmq" alt="Languages, frameworks, databases and DevOps" />
+    <img src="https://skillicons.dev/icons?i=java,py,c,cpp,html,spring,mysql,mongodb,docker,kubernetes,aws,rabbitmq,prometheus,grafana" alt="Languages, frameworks, databases, DevOps and monitoring" />
   </a>
 </p>
 
