@@ -84,39 +84,77 @@
 ## 📦 Current Projects
 
 <table align="center">
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Tech Stack</th>
-      <th>Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>🚀 <b>E-Commerce Microservices</b></td>
-      <td>Spring Boot · Spring Cloud · MySQL · Docker</td>
-      <td>✅ Completed</td>
-    </tr>
-    <tr>
-      <td>📊 <b> JARVIS Voice Assistant </b></td>
-      <td>Python · FastAPI · MongoDB</td>
-      <td>✅ Completed</td>
-    </tr>
-    <tr>
-      <td>🧠 <b>Algorithm Visualizer</b></td>
-      <td>Java · Swing · OOP</td>
-      <td>✅ Completed</td>
-    </tr>
-    <tr>
-      <td>☁️ <b>Cloud Config Server</b></td>
-      <td>Spring Cloud · AWS · Git</td>
-      <td>✅ Completed</td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🚀 E-Commerce Microservices</h3>
+      <p>Online store backend built as microservices</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
+      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🔐 Role-Based Authentication</h3>
+      <p>Access control based on user roles</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+      </p>
+      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" /><br/><br/>
+      <a href="https://github.com/drxzx7/UserRoleAuthentication">🔗 View Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>📝 ToDo Application</h3>
+      <p>Backend for managing daily tasks</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      </p>
+      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" /><br/><br/>
+      <a href="https://github.com/drxzx7/ToDoApplication">🔗 View Repo</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>☁️ Cloud Config Server</h3>
+      <p>Centralized configuration for services</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      </p>
+      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🤖 JARVIS Voice Assistant</h3>
+      <p>Voice-driven assistant with a Python backend</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      </p>
+      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📚 RAG Pipeline Demo</h3>
+      <p>Full-stack demo of how RAG pipelines work</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      </p>
+      <img src="https://img.shields.io/badge/Status-In_Progress-F59E0B?style=for-the-badge" alt="In Progress" />
+    </td>
+  </tr>
 </table>
 
 <p align="center">
-  <i>🔗 Repo links coming soon — pinning the best ones to my profile.</i>
+  <i>🔗 More repo links coming soon.</i>
 </p>
 
 ---
