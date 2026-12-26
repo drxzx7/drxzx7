@@ -19,35 +19,17 @@
 <!-- ========================== ABOUT ME ========================== -->
 ## 🧑‍💻 About Me
 
-I'm a **Backend Developer** who enjoys building clean, reliable and scalable systems with **Java** and **Spring Boot**. I like working through data structures, algorithms and system design, and I'm now growing my frontend skills with **React.js**.
+  ✔️ I'm a passionate **Backend Developer** and **4 x Hackathon Semi-Finalist** who loves crafting clean, robust, and scalable systems.
+  
+  ✔️ I enjoy diving deep into algorithms, data structures, and system design to solve real-world problems.
+  
+  ✔️ I've recently started exploring **React.js** to bridge the gap between powerful backends and interactive frontends.
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔭 Currently Building</h3>
-      <p align="center">Spring Boot Microservices<br/>RESTful APIs</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🌱 Currently Exploring</h3>
-      <p align="center">Cloud Native · DevOps<br/>React.js</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">💬 Ask Me About</h3>
-      <p align="center">Java · Spring Boot<br/>C/C++ · Python · DBMS</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎯 2026 Goals</h3>
-      <p align="center">Contribute more to open source<br/>Ship a full-scale SaaS product</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  🏆 <b>4× Hackathon Semi-Finalist</b><br/>
-  <i>⚡ A successful <code>git push</code> still gives me goosebumps.</i>
-</p>
+- 🔭 I'm currently working on **Spring Boot Microservices** & RESTful APIs
+- 🌱 I'm exploring **Cloud Native**, **DevOps**, and **React.js**
+- 💬 Ask me about **Java, Spring Boot, C/C++, Python, and DBMS**
+- 🎯 **2026 Goals:** Contribute more to open-source and ship a full-scale SaaS product
+- ⚡ Fun fact: I debug with `SpringBoot projects` and still get goosebumps when `git push` succeeds
 
 ---
 <!-- ==================== CONNECT & PROFILES ==================== -->
