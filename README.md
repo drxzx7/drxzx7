@@ -126,7 +126,8 @@
         <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
         <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
       </p>
-      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" />
+      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" /><br/><br/>
+      <a href="https://github.com/drxzx7/microservices-config-project">🔗 View Repo</a>
     </td>
   </tr>
   <tr>
@@ -138,7 +139,8 @@
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       </p>
-      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" />
+      <img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Completed" /><br/><br/>
+      <a href="https://github.com/drxzx7/JARVIS-Voice-Assistant">🔗 View Repo</a>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>📚 RAG Pipeline Demo</h3>
